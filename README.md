@@ -58,9 +58,6 @@ The original dataset contains both `zepto_v1.xlsx` and `zepto_v2.csv`. The **CSV
 
 The dataset was obtained from Kaggle and is not claimed as original data collection by this project.
 
-Reference project/tutorial used for learning and project structure:
-
-[Amlan Mohanty's Zepto SQL Data Analysis Project](https://github.com/amlanmohanty1/zepto-SQL-data-analysis-project)
 
 This repository represents my own implementation, restructuring, data-validation decisions, SQL workflow, observations, and business analysis using **MySQL**.
 
@@ -502,24 +499,14 @@ The project also highlights an important analytical principle:
 
 ---
 
-## 📚 Reference & Acknowledgment
-
-This project was developed as a portfolio implementation using the publicly available Kaggle dataset and was informed by the reference Zepto SQL project by Amlan Mohanty.
-
-- **Dataset:** [Zepto Inventory Dataset — Kaggle](https://www.kaggle.com/datasets/palvinder2006/zepto-inventory-dataset)
-- **Reference project:** [Zepto SQL Data Analysis Project — GitHub](https://github.com/amlanmohanty1/zepto-SQL-data-analysis-project)
-
-The SQL workflow, organization, cleaning decisions, observations, and business analysis in this repository have been adapted and documented specifically for this portfolio project.
-
----
 
 ## 👤 Author
 
 **Vishal Ghosh**
 
-B.Tech Biotechnology | Data Analytics & Bioinformatics
+B.Tech Biotechnology | Data Analytics
 
-Interested in **Data Analytics, Data Science, SQL, and Machine Learning**.
+Interested in **Data Analytics, Data Science and Machine Learning**.
 
 ---
 
